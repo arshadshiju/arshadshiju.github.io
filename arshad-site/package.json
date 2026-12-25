@@ -1,0 +1,16 @@
+{
+  "name": "arshad-site",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/main_particles.js --bundle --minify --format=iife --target=es2022 --legal-comments=eof --outfile=site/app.js",
+    "dev": "esbuild src/main_particles.js --bundle --format=iife --target=es2022 --outfile=site/app.js --servedir=site --watch"
+  },
+  "dependencies": {
+    "d3-geo": "3.1.2",
+    "topojson-client": "3.1.0",
+    "world-atlas": "2.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
