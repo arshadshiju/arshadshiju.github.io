@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arshad Shiju</title>
+<meta name="description" content="Arshad Shiju: Data Science @ UC Berkeley. ML research, data & product, strategy.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arshadshiju.com/">
+<link rel="canonical" href="https://arshadshiju.com/">
+<meta property="og:title" content="Arshad Shiju">
+<meta property="og:description" content="Data Science @ UC Berkeley · ML Research, Data &amp; Product, Strategy">
+<meta property="og:image" content="https://arshadshiju.com/og-image.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://arshadshiju.com/og-image.png">
+<meta name="theme-color" content="#0e2a5e">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="512x512" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="claude:search" content="Personal portfolio site of a data science student. Thousands of dots train into the name like a model converging, with a live loss readout; below are a model card style bio, a scroll-drawn training curve of roles, a housing-law sorting animation, a rotating globe and three live demos: resume search, a film-take classifier and a KPI dashboard.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<!-- Map: Natural Earth via world-atlas. -->
+<style>
+:root{color-scheme:light dark;--dark:0;--bg:light-dark(#ffffff,#17181b);--ink:light-dark(#17181b,#f0f0ee);--soft:light-dark(#62656d,#a3a6ae);--line:light-dark(#e4e6ea,#2f3137);--card:light-dark(#ffffff,#1f2024);--acc:light-dark(#2b65b2,#6f9be8);--mono:"JetBrains Mono",ui-monospace,monospace}
+@media(prefers-color-scheme:dark){:root{--dark:1}}
+:root[data-theme=light]{color-scheme:light;--dark:0}:root[data-theme=dark]{color-scheme:dark;--dark:1}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:3px;text-decoration-thickness:1px}
+h2{font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.025em;margin:0 0 14px;font-weight:700}
+h3{margin:0;font-size:20px;line-height:1.25;letter-spacing:-.01em}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,48px)}
+.band{padding:clamp(64px,9vw,112px) 0;border-top:1px solid var(--line)}
+.lede{color:var(--soft);font-size:17px;max-width:62ch;margin:0 0 28px}
+.small{color:var(--soft);font-size:13px;margin:10px 0 0}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:0 14px;cursor:pointer}
+button:hover{border-color:var(--soft)}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.bar{display:block;height:6px;border-radius:3px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;background:var(--acc);border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px}
+.brand{font-weight:700;font-size:19px;letter-spacing:-.02em;text-decoration:none;color:light-dark(#163a78,#8fb0ee)}
+.top nav{display:flex;gap:clamp(12px,3vw,28px);font-size:15px}.top nav a{text-decoration:none;padding:10px 0}.top nav a:hover{text-decoration:underline}
+.hero{position:relative;height:clamp(380px,calc(100svh - 230px),640px);display:flex;flex-direction:column}
+@media(max-width:700px){.hero{height:calc(50vw + 260px);min-height:0}}
+#scene{flex:1;width:100%;min-height:0;display:block;touch-action:pan-y;opacity:0;transition:opacity .4s}
+.trainstat{position:absolute;top:18px;left:clamp(16px,4vw,48px);margin:0;font:500 13px var(--mono);color:var(--soft);font-variant-numeric:tabular-nums}
+.hero{background:#0e2a5e;color:#eef2fb}
+.hero .trainstat,.hero #hint{color:rgba(238,242,251,.62)}
+.hero .tools a,.hero .tools button{color:rgba(238,242,251,.62);background:transparent;border:1px solid rgba(238,242,251,.28);font-weight:600}
+.hero .tools a:hover,.hero .tools button:hover{color:#eef2fb;background:rgba(255,255,255,.06);border-color:rgba(238,242,251,.55)}
+.hero a:focus-visible,.hero button:focus-visible{outline-color:#fff}
+.herofoot{display:grid;justify-items:center;gap:10px;padding:0 16px 26px;text-align:center}
+.tag{margin:0;font-size:clamp(16px,2vw,19px);font-weight:600}.herofoot .tools{position:static;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.herofoot .tools a{display:inline-grid;place-items:center;min-height:44px;padding:0 16px;border-radius:10px;text-decoration:none}
+.ready #scene{opacity:1}#scene:focus{outline:none}#scene:focus-visible{outline:2px solid var(--soft);outline-offset:-6px;border-radius:12px}
+#hint{position:absolute;top:16px;left:0;right:0;text-align:center;margin:0;font-size:13px;pointer-events:none}
+@media(max-width:760px){#hint{top:42px}}
+.h-touch{display:none}@media(hover:none){.h-ptr{display:none}.h-touch{display:inline}}
+#hint.gone{opacity:0}
+
+</style>
+<header class="top"><div class="wrap"><a class="brand" href="#top">arshad shiju</a>
+<nav aria-label="Sections"><a href="#research">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav></div></header>
+<section class="hero" id="top">
+<canvas id="scene" aria-label="Thousands of dots training into the name Arshad. Move through them to scatter them."></canvas>
+<p id="trainstat" class="trainstat" aria-hidden="true"></p>
+<div class="herofoot"><p class="tag">Data Science @ UC Berkeley · ML Research, Data &amp; Product, Strategy</p>
+<div class="tools"><a href="#research">Work</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="retrain" type="button">Retrain</button></div></div>
+<p id="hint"><span class="h-ptr">Move</span><span class="h-touch">Drag</span> through the letters to scatter them</p>
+</section>
+
+<style>
+.mc{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.mc-head{padding:20px clamp(18px,3vw,32px);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.repo{font:500 15px var(--mono);margin:0}.repo b{font-weight:500;color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{font-size:13px;padding:3px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line);color:var(--soft)}
+.mc-body{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}
+.mc-body>div{padding:clamp(20px,3vw,36px)}.mc-body>div+div{border-left:1px solid var(--line)}
+.mc dl{margin:24px 0 0;display:grid;gap:18px}.mc dt{font-weight:700;font-size:15px}.mc dd{margin:4px 0 0;color:var(--soft)}
+.evals{width:100%;border-collapse:collapse;font-size:15px}.evals td{padding:11px 0;border-bottom:1px solid var(--line);vertical-align:top}.evals td+td{text-align:right;font-weight:700;white-space:nowrap;padding-left:16px}
+.evals td+td{color:var(--acc)}
+#kap{color:var(--acc)}
+.cm{color:var(--soft)}.sv{color:var(--acc)}
+.evalout{margin:14px 0 0;font-size:12.5px;line-height:1.75}.evalout .k{color:var(--ink)}.evalout .v{color:var(--acc);font-weight:600}.evalout .p{color:var(--soft)}
+.cur{display:inline-block;width:.6em;height:1.1em;vertical-align:-.2em;background:var(--ink);animation:blink 1.05s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+pre{margin:22px 0 0;padding:16px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font:500 13px/1.7 var(--mono);overflow-x:auto}
+@media(max-width:820px){.mc-body{grid-template-columns:1fr}.mc-body>div+div{border-left:0;border-top:1px solid var(--line)}}
+</style>
+<section class="band" id="about" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap">
+<div class="mc">
+<div class="mc-head"><p class="repo">arshadshiju / <b>arshad-shiju</b></p>
+<div class="tags"><span>data-science</span><span>nlp</span><span>ai-policy</span><span>strategy</span><span>product</span><span>uc-berkeley-2028</span></div></div>
+<div class="mc-body"><div>
+<h2>Model card</h2>
+<p class="lede" style="margin:0">Data Science student at UC Berkeley, minor in Public Policy, who builds ML systems for business, research and social good.</p>
+<dl>
+<dt>Training data</dt><dd>UC Berkeley, B.A. Data Science. Probability for Data Science, Structure and Interpretation of Computer Programs, Foundations of Data Science, Foundations of Business, Data and Decisions.</dd>
+<dt>Intended use</dt><dd>ML research, data and policy, business strategy, product management and social impact.</dd>
+<dt>Known limitations</dt><dd>Still in training: graduates Spring 2028.</dd>
+<dt>Also runs</dt><dd>President @ Berkeley Haas Pride Business Association<br>Project Leader and Equity Chair @ The Berkeley Group</dd>
+<dt>Hyperparameters</dt><dd>Hiking, gardening, aquaponic farming, Christopher Nolan’s and Denis Villeneuve’s sci-fi, Duolingo, photography, karate.</dd>
+</dl></div>
+<div>
+<h3>Eval results</h3>
+<pre class="evalout" aria-label="Eval results: housing-law macro accuracy 0.96, Cohen's kappa 0.93, Climate Science Olympiad 7th of 50,600, 7,000+ AI reviewer recommendations benchmarked, 3+ tonnes of produce upcycled per week, 1,300+ youth reached, $12k+ grant funding raised"><span class="p">&gt;&gt;&gt;</span> arshad.evaluate()
+{
+  <span class="k">'housing_law_macro_accuracy'</span>:   <span class="v">0.96</span>,
+  <span class="k">'housing_law_cohens_kappa'</span>:     <span class="v">0.93</span>,
+  <span class="k">'climate_olympiad_rank'</span>:        <span class="v">'7th / 50,600'</span>,
+  <span class="k">'ai_reviewer_recs_benchmarked'</span>: <span class="v">'7,000+'</span>,
+  <span class="k">'romainder_produce_per_week'</span>:   <span class="v">'3+ tonnes'</span>,
+  <span class="k">'moonshot_youth_reached'</span>:       <span class="v">'1,300+'</span>,
+  <span class="k">'grant_funding_raised'</span>:         <span class="v">'$12k+'</span>,
+}
+<span class="p">&gt;&gt;&gt;</span> <span class="cur"></span></pre>
+<pre><span class="cm"># technical</span>
+python    <span class="sv">pandas numpy scikit-learn pytorch</span>
+sql       <span class="sv">mysql postgresql</span>
+nlp       <span class="sv">fine-tuning rag classification</span>
+llm       <span class="sv">groq claude</span>
+also      <span class="sv">r java html/css/js git</span>
+tools     <span class="sv">cursor claude-code airtable</span></pre>
+<pre><span class="cm"># non-technical</span>
+lead      <span class="sv">leadership mentoring project-mgmt</span>
+strategy  <span class="sv">consulting market-research</span>
+policy    <span class="sv">policy-analysis ai-governance</span>
+funding   <span class="sv">fundraising grant-writing budgets</span>
+people    <span class="sv">workshops public-speaking</span></pre>
+</div></div></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:clamp(24px,4vw,56px);align-items:center}
+.figs{display:flex;flex-wrap:wrap;gap:24px 36px;margin:4px 0 0}.figs div{display:grid}.figs b{font-size:34px;line-height:1.1;letter-spacing:-.02em}.figs span{color:var(--soft);font-size:14px;max-width:30ch}
+#gauge{width:150px;height:86px;display:block}#gauge .t{fill:none;stroke:var(--line);stroke-width:10}#gauge .v{fill:none;stroke:var(--acc);stroke-width:10;stroke-dasharray:100;stroke-dashoffset:100}
+#needle line{stroke:var(--ink);stroke-width:3;stroke-linecap:round}#needle circle{fill:var(--ink)}#gauge .ticks text{fill:var(--soft);font:500 10px Inter,system-ui,sans-serif;text-anchor:middle}
+.stage{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}
+#taxo{width:100%;height:340px;display:block}
+#feed{margin:10px 4px 0;min-height:48px;font-size:14px;color:var(--soft)}#feed span{font-family:var(--mono);font-size:13px;color:var(--ink)}#feed b{color:var(--acc);font-weight:600}
+.stage .row1{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 4px}
+.two.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+@media(max-width:900px){.two,.two.even{grid-template-columns:1fr}}
+</style>
+<section class="band" id="research"><div class="wrap two">
+<div><h2>Sorting 2.7 million local laws</h2>
+<p class="lede">At the Berkeley Responsibility Lab’s Local Laws Observatory, I co-designed the codebook that decides how a city or county law relates to housing, then tested whether an LLM could apply it as well as human experts.</p>
+<div class="figs">
+<div><svg id="gauge" viewBox="0 0 150 86" role="img" aria-label="Cohen's kappa 0.93"><path class="t" d="M12 78a63 63 0 0 1 126 0"/><path class="v" id="gv" pathLength="100" d="M12 78a63 63 0 0 1 126 0"/><g class="ticks"><text x="12" y="86">0</text><text x="138" y="86">1</text></g><g id="needle" transform="rotate(-90 75 78)"><line x1="75" y1="78" x2="75" y2="26"/><circle cx="75" cy="78" r="5"/></g></svg><b id="kap">κ 0.00</b><span>agreement with human gold labels</span></div>
+<div><b>96%</b><span>macro-category accuracy</span></div>
+<div><b id="lawcount">0</b><span>laws being sorted so far</span></div>
+</div>
+<p class="small">Adopted by Snorkel AI annotators and used in 2 papers in progress.</p></div>
+<div class="stage"><div class="row1"><span class="small" style="margin:0">Each square is about 4,800 laws. Blue squares are real examples from the codebook. Scroll to sort them; scroll back up to rewind.</span></div>
+<canvas id="taxo" aria-label="Animation of laws sorting into Core Housing, Adjacent Housing, Not Housing and Garbled categories"></canvas>
+<p id="feed" aria-live="off"></p>
+<p class="small">Bin sizes are illustrative, not the real label counts.</p></div>
+</div></section>
+
+<style>
+.globe-wrap{position:relative;max-width:520px;width:100%;margin:0 auto}
+#globe{width:100%;aspect-ratio:1;display:block;cursor:grab;touch-action:pan-y}#globe:active{cursor:grabbing}
+#places{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 0}#places button{border-radius:99px;font-size:14px;min-height:40px}
+.kg{margin:26px 0 0;padding:16px 18px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-size:15px;color:var(--soft)}.kg b{color:var(--acc);font-size:24px;font-variant-numeric:tabular-nums}
+</style>
+<section class="band" id="romainder"><div class="wrap two even">
+<div class="globe-wrap"><canvas id="globe" aria-label="Globe with Romainder's 8 countries highlighted. Drag to turn it."></canvas></div>
+<div><h2>Romainder: rescuing produce in 8 countries</h2>
+<p class="lede">I co-founded Romainder in 2021. It is a Singapore-based youth organisation and the youngest social enterprise in the global Slow Food Youth Network, turning ugly and expired fruit and vegetables into food for low-income communities.</p>
+<div class="figs"><div><b>8</b><span>countries, 4 continents</span></div><div><b>60+</b><span>members</span></div><div><b>3+ tonnes</b><span>produce each week</span></div><div><b>$12k+</b><span>from the UN Sustainable Development Solutions Network, the International Baccalaureate and the National Youth Council of Singapore</span></div></div>
+<div id="places" aria-label="Turn the globe to a country"></div>
+<p class="kg">At that rate, Romainder has rescued <b id="kg">0.00</b> kg of produce since you opened this page.</p>
+</div></div></section>
+
+<style>
+#work{border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){#work{height:300vh}#work .stick{position:sticky;top:60px;min-height:calc(100svh - 60px);display:flex;align-items:center}}
+#work .stick{padding:clamp(40px,6vw,72px) 0}
+.cv{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+#loss{width:100%;height:clamp(220px,40vh,360px);display:block;overflow:visible}
+#loss .ghost{fill:none;stroke:var(--line);stroke-width:2;stroke-dasharray:3 5}
+#loss .line{fill:none;stroke:var(--acc);stroke-width:3}
+#loss .pt{fill:var(--card);stroke:var(--ink);stroke-width:2;cursor:pointer}#loss .pt.on{fill:var(--acc);stroke:var(--acc)}
+#loss .ax{fill:var(--soft);font-size:12px}#loss .axl{stroke:var(--line)}
+.ck{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;min-height:230px}
+.ck-step{margin:0 0 8px;color:var(--soft);font-size:13px}.ck-org{margin:4px 0 0;color:var(--acc);font-weight:600}
+.ck ul{margin:14px 0 0;padding-left:18px;color:var(--soft);font-size:15px}.ck li+li{margin-top:6px}
+@media(max-width:820px){.cv{grid-template-columns:1fr}.ck{min-height:0}}
+</style>
+<section id="work"><div class="stick"><div class="wrap" style="width:100%">
+<h2>11 checkpoints since 2021</h2>
+<p class="lede">Scroll to train the curve. Each point is a role; tap or hover one to read it.</p>
+<div class="cv"><div><svg id="loss" aria-label="Training curve with one checkpoint per role"></svg><p class="small">The curve is for fun. The roles and dates are real.</p></div>
+<div id="ck" class="ck" aria-live="polite"></div></div>
+</div></div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(20px,4vw,56px);padding:clamp(36px,5vw,56px) 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:12px}
+.proj.wide{grid-template-columns:1fr;gap:20px}.proj.wide .how{max-width:70ch}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+.proj h3{font-size:26px;letter-spacing:-.02em}
+.repo-link{color:var(--acc);font-weight:700}
+.ext::after{content:'';display:inline-block;width:.62em;height:.62em;margin-left:.22em;vertical-align:.05em;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9 9 3M4.5 3H9v4.5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 9 9 3M4.5 3H9v4.5'/%3E%3C/svg%3E") center/contain no-repeat}.proj .how{color:var(--soft);margin:10px 0 0}
+.demo{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(16px,2.5vw,24px)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.chips button{border-radius:99px;font-size:14px;min-height:38px;background:var(--bg)}
+#askf{display:flex;gap:8px}
+input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
+#askf button{background:var(--ink);color:var(--bg);border-color:var(--ink);flex:none}
+.answer{margin:18px 0 0}.answer p{margin:0 0 10px}.answer sup{color:var(--acc);font-weight:700}
+.srcs{margin:14px 0 0;padding-left:22px;font-size:14px;color:var(--soft);display:grid;gap:8px}.srcs b{color:var(--ink)}.srcs .bar{margin-top:5px;max-width:240px}
+.miss{color:var(--soft);margin:18px 0 0}
+textarea{min-height:96px;resize:vertical}
+#cls{display:grid;gap:10px;margin:16px 0 0}#cls .row{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3em;gap:12px;align-items:center;font-size:15px}
+#cls .bar{height:10px}#cls .bar i{background:var(--soft)}#cls .win .bar i{background:var(--acc)}#cls .win{font-weight:700}#cls b{text-align:right;font-variant-numeric:tabular-nums}
+#takes{margin:14px 0 0}
+</style>
+<section class="band" id="projects"><div class="wrap">
+<h2>Try my projects</h2>
+<p class="lede">Small, in-browser versions of things I’ve built. They run on this page with no AI calls.</p>
+
+<div class="proj"><div><h3>Ask about Arshad</h3>
+<p class="how">A pocket version of my <a class="repo-link ext" href="https://github.com/arshadshiju/berkeley-professor-guide" target="_blank" rel="noopener">Berkeley Professor Guide</a>, a RAG system over Rate My Professors and Reddit with sentence-transformer embeddings and ChromaDB. Here, a BM25 retriever searches my resume and cites the passages it used.</p></div>
+<div class="demo"><div id="chips" class="chips"></div>
+<form id="askf"><input id="q" type="search" aria-label="Ask a question about Arshad" autocomplete="off"><button>Ask</button></form>
+<div id="ans" aria-live="polite"></div></div></div>
+
+<div class="proj wide" id="redistricting"><div><h3>Can you spot a gerrymander?</h3>
+<p class="how">From my research comparing <b>Sequential Monte Carlo</b> and <b>genetic algorithms</b> for redistricting, which simulated 5,000 California plans, and my work at the Virginia Tech Thinkabit Lab. Algorithms catch gerrymanders by drawing thousands of fair maps and checking whether the real one is an outlier.</p>
+<ol class="steps"><li><b>The map.</b> 100 precincts, shaded by how they vote, split into 5 districts of about 20.</li>
+<li><b>Draw.</b> Pick a district and paint precincts into it, or load a gerrymander. The scores update as you go.</li>
+<li><b>Run.</b> A Sequential Monte Carlo sampler builds 2,000 fair maps, one district at a time, and shows where yours lands.</li></ol>
+<p class="small">A simplified SMC on a toy map, not the full model from my research.</p>
+<a class="paper" href="Arshad-Shiju-Redistricting-SMC-vs-GA.pdf" target="_blank" rel="noopener">Read the full paper <span>PDF · 42 pages</span></a></div>
+<div class="demo gdemo">
+<div class="g-map"><div class="glab">1 · The map</div>
+<svg id="gmap" viewBox="-0.5 -0.5 101 101" role="img" aria-label="Grid of 100 precincts split into 5 districts"></svg>
+<div class="gkey"><span><i style="background:#2f5fb3"></i>Votes Blue</span><span><i style="background:#c8493a"></i>Votes Red</span><span>Darker = stronger lean</span></div></div>
+<div class="g-draw"><div class="glab">2 · Draw</div>
+<div id="gbrush" class="gbrush"></div>
+<div id="gpre" class="chips"><button type="button" data-p="strips">Even strips</button><button type="button" data-p="blue">Gerrymander for Blue</button><button type="button" data-p="red">Gerrymander for Red</button><button type="button" data-p="fair">Random fair map</button></div>
+<div id="gstats" class="gstats"></div><p id="gwarn" class="gwarn" role="status"></p></div>
+<div class="g-runhead"><div class="glab" style="margin:0">3 · Run</div><button id="grun" type="button">Run SMC: 2,000 fair maps</button><span id="gcount" class="small" style="margin:0"></span></div>
+<div class="g-smc"><p class="sublab">Live SMC sampler · 48 particles</p>
+<canvas id="smc" aria-label="48 particles, each a district map being built by Sequential Monte Carlo"></canvas>
+<p id="smcstage" class="small" aria-live="polite">Press Run to watch 48 particles build maps, one district at a time.</p></div>
+<div class="g-hist"><p class="sublab">Blue seats across all sampled maps</p>
+<div id="ghist" class="ghist" aria-label="Blue seats across fair maps"></div><p class="hcap">Blue seats won</p>
+<p id="gverdict" class="gverdict" aria-live="polite"></p></div>
+</div></div>
+
+<div class="proj"><div><h3>Letterboxd take classifier</h3>
+<p class="how">The real <a class="repo-link ext" href="https://github.com/arshadshiju/letterboxd-discourse-categorizer" target="_blank" rel="noopener">Letterboxd Discourse Categorizer</a> fine-tunes DistilBERT and benchmarks it against zero-shot Llama 3.3 70B with per-class F1 and calibration. This demo uses a light keyword model so it loads instantly.</p></div>
+<div class="demo"><label for="take" class="small" style="display:block;margin:0 0 8px">Write a film take</label><textarea id="take"></textarea>
+<div id="cls" aria-live="polite"></div><div id="takes" class="chips"></div></div></div>
+
+<div class="proj"><div><h3>Habitat KPI dashboard</h3>
+<p class="how">For <b>Habitat for Humanity East Bay/Silicon Valley</b> I cleaned their data and built a clickable dashboard used daily by 70+ staff: 9 metrics in a three-part framework of outcomes, system performance and diagnostic cause.</p>
+<p class="small">This is one section of the full dashboard, shown with synthetic data. Switch quarters to see the numbers change.</p></div>
+<div class="demo" id="hab"></div></div>
+
+</div></section>
+
+<style>
+#hab{font-size:14px;--g:light-dark(#4f7a5a,#79a785);--n:light-dark(#34476c,#8ea3cc);--y:light-dark(#c69544,#dcb066)}
+.htabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:2px}.htabs button{flex:none;border-radius:99px;font-size:13px;min-height:36px}.htabs [aria-selected=true]{background:var(--n);border-color:var(--n);color:#fff}
+.hchart{display:flex;height:200px;margin:16px 0 0;border-bottom:1px solid var(--line)}.hq{display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;padding:0 clamp(10px,2.4vw,26px)}.hq+.hq{border-left:1px dashed var(--line)}
+.hq span small{font-size:inherit;font-weight:500}@media(max-width:600px){.hq span small{display:none}}
+.hq span{font-size:12px;color:var(--soft);white-space:nowrap;padding:6px 0;transform:translateY(100%)}.hq.on span{color:var(--ink);font-weight:700}
+.hbars{display:flex;align-items:flex-end;gap:5px;height:170px;width:100%;max-width:150px}.hbars i{flex:1;border-radius:4px 4px 0 0;position:relative;opacity:.55}.hq.on .hbars i{opacity:1}
+.hbars em{position:absolute;top:-18px;left:0;right:0;text-align:center;font-style:normal;font-size:11px;color:var(--soft)}
+.c0{background:var(--g)}.c1{background:var(--n)}.c2{background:var(--y)}
+.hleg{display:flex;flex-wrap:wrap;gap:6px 16px;margin:30px 0 0;color:var(--soft);font-size:13px}.hleg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.htiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:16px 0 0}@media(max-width:480px){.htiles{grid-template-columns:repeat(2,minmax(0,1fr))}}.htiles>div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid}
+.htiles span{font-size:12px;color:var(--soft)}
+.tl{display:grid;gap:6px}.spark{width:100%;max-width:120px;height:22px;fill:none;stroke:var(--soft);stroke-width:1.6}.spark circle{fill:var(--ink);stroke:none}.spark .all{stroke:var(--line);stroke-width:1.4}.spark path:not(.all){stroke:var(--ink)}.htiles b{font-size:22px;letter-spacing:-.01em}.htiles em{font-style:normal;font-size:12px;white-space:nowrap}.up{color:var(--g)}.dn{color:#c2412d}
+.hnote{margin:20px 0 10px;color:var(--soft);font-size:13px}
+.hpil{display:grid;gap:10px}.hpil>div{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.hpil h4{margin:0;padding:10px 14px;color:#fff;font-size:13px}.p0 h4{background:var(--g)}.p1 h4{background:var(--n)}.p2 h4{background:var(--y)}
+.p0 .bar i{background:var(--g)}.p1 .bar i{background:var(--n)}.p2 .bar i{background:var(--y)}
+.m{padding:10px 14px;border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center}.m:first-of-type{border-top:0}.m>p{margin:0}
+.m .bar{grid-column:1}.m .st{grid-column:2;text-align:right}
+@media(max-width:600px){.m{grid-template-columns:1fr}.m .bar,.m .st{grid-column:1;text-align:left}}
+.io{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin:0}.io input{width:64px;padding:5px 8px;font-weight:700}.io>span{width:3.2em;color:var(--soft);font-size:13px}.io label{display:flex;align-items:center;gap:6px;color:var(--soft);font-size:13px}.io label input{width:58px;font-weight:500}
+.st{margin:0;font-size:12px;font-weight:600;white-space:nowrap}.ok{color:var(--g)}.warn{color:#a8641b}.bad{color:#c2412d}
+
+.paper{display:inline-flex;align-items:center;gap:10px;margin:16px 0 0;min-height:44px;padding:0 16px;border-radius:10px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600}.paper span{font-weight:500;opacity:.7;font-size:14px}.paper:hover{background:var(--acc)}
+.steps{margin:14px 0 0;padding-left:20px;color:var(--soft);display:grid;gap:6px;max-width:70ch}.steps b{color:var(--ink)}
+.gdemo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-areas:"map draw" "head head" "smc hist";gap:clamp(18px,3vw,32px) clamp(18px,3vw,36px)}
+.g-map{grid-area:map}.g-draw{grid-area:draw}.g-smc{grid-area:smc}.g-hist{grid-area:hist}
+.g-runhead{grid-area:head;display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding-top:22px;border-top:1px solid var(--line)}
+.sublab{margin:0 0 10px;font-size:13px;color:var(--soft)}
+@media(max-width:820px){.gdemo{grid-template-columns:1fr;grid-template-areas:"map" "draw" "head" "smc" "hist"}}
+.glab{font-weight:700;font-size:14px;margin:0 0 10px}
+#gmap{width:100%;max-width:460px;display:block;aspect-ratio:1;touch-action:none;cursor:crosshair;border-radius:8px}
+#gmap line{stroke:var(--ink);stroke-width:.55;stroke-linecap:round}#gmap .edge{fill:none;stroke:var(--ink);stroke-width:.7}
+#gmap .lab{stroke:#fff;stroke-width:.8}#gmap text{fill:#fff;font:700 4.2px Inter,system-ui,sans-serif;text-anchor:middle;pointer-events:none}
+#smc{width:100%;max-width:460px;aspect-ratio:8/6;display:block}
+.gkey{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;font-size:13px;color:var(--soft)}.gkey i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+.gbrush{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.gbrush button{font-size:13px;min-height:38px;padding:0 10px;display:flex;gap:6px;align-items:center}
+.gbrush small{color:var(--soft);font-size:12px}.gbrush [aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}.gbrush [aria-pressed=true] small{color:inherit;opacity:.7}
+.gstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.gstats div{border:1px solid var(--line);border-radius:10px;padding:8px 12px;display:grid}
+.gstats span{font-size:12px;color:var(--soft)}.gstats b{font-size:18px}.gstats i{font-style:normal}.gstats em{font-style:normal;font-size:12px;color:var(--soft)}
+.gwarn{margin:8px 0 0;min-height:20px;font-size:13px;color:#c2412d}
+.grun{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}#grun{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ghist{display:flex;align-items:flex-end;gap:8px;height:clamp(160px,22vw,250px);margin:24px 0 0;border-bottom:1px solid var(--line)}
+.hb{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;position:relative}
+.hb i{display:block;width:100%;background:var(--line);border-radius:4px 4px 0 0;transition:height .15s}.hb.you i{background:var(--acc)}
+.hb .hv{font-size:12px;color:var(--soft)}.hb .hk{position:absolute;bottom:-22px;font-size:13px;font-weight:600}.hb.you .hk{color:var(--acc)}
+.hcap{margin:28px 0 0;font-size:12px;color:var(--soft);text-align:center}.gverdict{margin:12px 0 0;font-size:15px}
+</style>
+
+<style>
+#contact h2{font-size:clamp(34px,6vw,64px)}
+.card{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin:28px 0 0;font-size:18px}
+.card a{font-weight:600}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+</style>
+<section class="band" id="contact"><div class="wrap">
+<h2>Let’s build something <span style="color:var(--acc)">together.</span></h2>
+<p class="lede">I’m looking for ML, data, product and strategy research roles and internships.<br>The fastest way to reach me is email.</p>
+<div class="card"><a href="mailto:arshadshiju@berkeley.edu">arshadshiju@berkeley.edu</a><button id="copy" type="button">Copy email</button>
+<a class="ext" href="https://www.linkedin.com/in/arshadshiju/" target="_blank" rel="noopener">LinkedIn</a><a class="ext" href="https://github.com/arshadshiju" target="_blank" rel="noopener">GitHub</a></div>
+</div></section>
+<footer><div class="wrap">Map data: Natural Earth.</div></footer>
+<script src="app.js"></script>
+</body></html>
